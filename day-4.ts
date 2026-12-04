@@ -48,6 +48,6 @@ const calculateTotal = (barcodes: string[]): number => {
 
 console.log("Part 1 instructions needed:", calculateTotal(inputBarcodes));
 console.log(
-	"Part 1 instructions needed:",
+	"Part 2 instructions needed:",
 	getMinimumInstructions(inputBarcodes.join("")),
 );
