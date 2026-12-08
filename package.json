@@ -19,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/mikehodgson/aoc2026/issues"
   },
-  "homepage": "https://github.com/mikehodgson/aoc2026#readme"
+  "homepage": "https://github.com/mikehodgson/aoc2026#readme",
+  "dependencies": {
+    "bigint-isqrt": "^0.3.2"
+  }
 }
